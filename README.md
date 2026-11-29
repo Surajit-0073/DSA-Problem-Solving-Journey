@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2076-process-restricted-friend-requests) |
 | [2685-count-the-number-of-complete-components](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3310-remove-methods-from-project) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2076-process-restricted-friend-requests) |
 | [2685-count-the-number-of-complete-components](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/2685-count-the-number-of-complete-components) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Two Pointers
