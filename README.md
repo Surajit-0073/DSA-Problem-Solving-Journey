@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3983-subsequence-after-one-replacement](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
