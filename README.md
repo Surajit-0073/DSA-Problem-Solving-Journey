@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3312-sorted-gcd-pair-queries](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3312-sorted-gcd-pair-queries) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3693-climbing-stairs-ii](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/3693-climbing-stairs-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3693-climbing-stairs-ii](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/3693-climbing-stairs-ii) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3700-number-of-zigzag-arrays-ii) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/1872-stone-game-viii) |
 | [2256-minimum-average-difference](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2256-minimum-average-difference) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3312-sorted-gcd-pair-queries) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Math
@@ -381,4 +384,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2301-match-substring-after-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
