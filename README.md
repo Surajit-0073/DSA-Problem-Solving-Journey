@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2301-match-substring-after-replacement) |
@@ -307,10 +308,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2104-sum-of-subarray-ranges) |
 ## Recursion
 |  |
 | ------- |
