@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/1510-stone-game-iv) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2685-count-the-number-of-complete-components](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/2685-count-the-number-of-complete-components) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/2685-count-the-number-of-complete-components) |
@@ -375,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/3568-minimum-moves-to-clean-the-classroom) |
