@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Surajit-0073/DSA-Problem-Solving-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/Surajit-0073/Longest-Common-Prefix/tree/master/2685-count-the-number-of-complete-components) |
